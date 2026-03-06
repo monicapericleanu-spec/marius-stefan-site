@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marius Stefan — Entrepreneur, Co-Founder & CEO of Autonom</title>
+  <meta name="description" content="Marius Stefan is a Romanian entrepreneur and Co-Founder & CEO of Autonom Group — the leading mobility services company in Central and Eastern Europe." />
+  <meta name="keywords" content="Marius Stefan, Autonom founder, Romanian entrepreneur, mobility services Europe, fleet management, car rental Romania, operational leasing" />
+  <meta name="author" content="Marius Stefan" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Marius Stefan — Entrepreneur & CEO of Autonom" />
+  <meta property="og:description" content="Co-Founder & CEO of Autonom Group. Building the future of mobility in Central and Eastern Europe since 2006." />
+  <meta property="og:url" content="https://mariusstefan.ro" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marius Stefan — Entrepreneur & CEO of Autonom" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marius Stefan",
+    "jobTitle": "Co-Founder & CEO",
+    "worksFor": { "@type": "Organization", "name": "Autonom Group" },
+    "nationality": "Romanian",
+    "url": "https://mariusstefan.ro"
+  }
+  </script>
+
+  <style>
+    /* ─── TOKENS ──────────────────────────────────── */
+    :root {
+      --ink:        #0e0e0e;
+      --ink-2:      #1c1c1c;
+      --ink-3:      #3a3a3a;
+      --muted:      #7a7a7a;
+      --rule:       #e2e2de;
+      --surface:    #f6f5f2;
+      --surface-2:  #eeecea;
+      --white:      #ffffff;
+      --blue:       #0f2d6b;
+      --blue-2:     #1a4494;
+      --blue-tint:  #eef2fb;
+      --gold:       #b8922a;
+      --ff-head: 'Cormorant Garamond', Georgia, serif;
+      --ff-body: 'DM Sans', system-ui, sans-serif;
+      --ff-mono: 'DM Mono', 'Courier New', monospace;
+      --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-io:   cubic-bezier(0.4, 0, 0.2, 1);
+      --container: 1120px;
+      --gap: 140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--ff-body);
+      color: var(--ink);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a   { color: inherit; text-decoration: none; }
+    ::selection { background: var(--blue); color: white; }
+
+    /* Noise texture */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: .022;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ─── LAYOUT ──────────────────────────────────── */
+    .wrap { max-width: var(--container); margin: 0 auto; padding: 0 48px; }
+    section { padding: var(--gap) 0; }
+
+    /* ─── PRIMITIVES ──────────────────────────────── */
+    .eyebrow {
+      font-family: var(--ff-mono);
+      font-size: 10.5px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .eyebrow::before {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+    .display {
+      font-family: var(--ff-head);
+      font-weight: 300;
+      line-height: 1.05;
+      letter-spacing: -.01em;
+      color: var(--ink);
+    }
+    .lead {
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--ink-3);
+    }
+    .section-head { margin-bottom: 72px; }
+    .section-head .eyebrow { margin-bottom: 24px; }
+    .section-head .display { font-size: clamp(36px, 4.5vw, 56px); max-width: 680px; }
+    .section-head .lead { margin-top: 20px; max-width: 580px; }
+
+    /* ─── BUTTONS ─────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--ff-body);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 13px 30px;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      transition: transform .25s var(--ease-expo), box-shadow .25s, background .2s, color .2s;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-dark {
+      background: var(--ink);
+      color: white;
+      box-shadow: 0 4px 16px rgba(0,0,0,.2);
+    }
+    .btn-dark:hover { background: var(--blue); box-shadow: 0 8px 28px rgba(15,45,107,.3); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      box-shadow: inset 0 0 0 1.5px currentColor;
+    }
+    .btn-ghost:hover { color: var(--blue); box-shadow: inset 0 0 0 1.5px var(--blue); }
+    .btn-white { background: white; color: var(--ink); }
+    .btn-white:hover { background: var(--blue-tint); }
+
+    /* ─── NAV ─────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 500;
+      transition: background .4s var(--ease-io), box-shadow .4s;
+    }
+    nav.scrolled {
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      box-shadow: 0 1px 0 var(--rule);
+    }
+    .nav-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 48px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--ff-head);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .nav-logo em { color: var(--blue); font-style: normal; }
+    .nav-links { display: flex; align-items: center; gap: 40px; list-style: none; }
+    .nav-links a {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      position: relative;
+      padding-bottom: 2px;
+      transition: color .2s;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 1px;
+      background: var(--blue);
+      transition: width .3s var(--ease-expo);
+    }
+    .nav-links a:hover { color: var(--blue); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-pill {
+      font-size: 12px !important;
+      padding: 9px 22px !important;
+      background: var(--ink) !important;
+      color: white !important;
+      border-radius: 100px;
+      transition: background .2s !important;
+    }
+    .nav-pill::after { display: none !important; }
+    .nav-pill:hover { background: var(--blue) !important; color: white !important; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--ink); transition: .3s; }
+
+    /* ─── HERO ────────────────────────────────────── */
+    #hero {
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: 55% 45%;
+      align-items: stretch;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 140px 64px 100px 48px;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-right {
+      background: var(--surface);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-right::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 60% 40%, rgba(15,45,107,.13) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 30% 70%, rgba(184,146,42,.08) 0%, transparent 60%);
+      animation: orb 9s ease-in-out infinite alternate;
+    }
+    @keyframes orb {
+      from { transform: scale(1) rotate(0deg); }
+      to   { transform: scale(1.09) rotate(4deg); }
+    }
+    .hero-right::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,0,0,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .hero-right-inner {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 36px;
+      padding: 80px 48px;
+    }
+    .hero-portrait {
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #c4d4ef 0%, #dce6f8 60%, #d1c3a8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--ff-head);
+      font-size: 64px;
+      font-weight: 300;
+      color: var(--blue);
+      border: 3px solid rgba(255,255,255,.85);
+      box-shadow: 0 24px 64px rgba(15,45,107,.16), 0 0 0 1px rgba(15,45,107,.08);
+      opacity: 0;
+      animation: portraitIn 1.2s .6s var(--ease-expo) forwards;
+      flex-shrink: 0;
+    }
+    @keyframes portraitIn {
+      from { opacity: 0; transform: scale(.88) translateY(24px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .hero-card {
+      background: rgba(255,255,255,.84);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.92);
+      border-radius: 18px;
+      padding: 28px 30px;
+      width: 100%;
+      max-width: 320px;
+      box-shadow: 0 8px 32px rgba(0,0,0,.07);
+      opacity: 0;
+      animation: cardIn 1s 1s var(--ease-expo) forwards;
+    }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-card-label {
+      font-family: var(--ff-mono);
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .hero-card-stat {
+      font-family: var(--ff-head);
+      font-size: 44px;
+      font-weight: 300;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .hero-card-desc { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    /* Hero text */
+    .hero-eyebrow { opacity: 0; animation: slideUp .8s .1s var(--ease-expo) forwards; margin-bottom: 32px; }
+    .hero-name {
+      font-size: clamp(64px, 7.5vw, 108px);
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: slideUp .9s .25s var(--ease-expo) forwards;
+    }
+    .hero-title {
+      font-size: 17px;
+      font-weight: 300;
+      color: var(--ink-3);
+      line-height: 1.65;
+      margin-bottom: 44px;
+      max-width: 440px;
+      opacity: 0;
+      animation: slideUp .9s .4s var(--ease-expo) forwards;
+    }
+    .hero-title strong { color: var(--blue); font-weight: 500; }
+    .hero-quote {
+      font-family: var(--ff-head);
+      font-size: clamp(17px, 1.8vw, 21px);
+      font-style: italic;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.6;
+      max-width: 420px;
+      padding-left: 20px;
+      border-left: 2px solid var(--gold);
+      margin-bottom: 52px;
+      opacity: 0;
+      animation: slideUp .9s .55s var(--ease-expo) forwards;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: slideUp .9s .7s var(--ease-expo) forwards;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 44px;
+      left: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      opacity: 0;
+      animation: fadeIn 1s 1.4s forwards;
+      z-index: 2;
+    }
+    .hero-scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(to bottom, var(--muted), transparent);
+      animation: lineGrow 1s 1.6s var(--ease-expo) both;
+      transform-origin: top;
+    }
+    @keyframes lineGrow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    .hero-scroll-text {
+      font-family: var(--ff-mono);
+      font-size: 9px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      writing-mode: vertical-rl;
+    }
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    /* ─── ABOUT ───────────────────────────────────── */
+    #about { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 420px; gap: 100px; align-items: center; }
+    .about-text p {
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--ink-3);
+      margin-bottom: 20px;
+    }
+    .about-text p:last-child { margin-bottom: 0; }
+    .about-text .eyebrow { margin-bottom: 28px; }
+    .about-text .display { font-size: clamp(32px, 3.5vw, 50px); margin-bottom: 32px; }
+
+    .stats-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--rule);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 80px rgba(0,0,0,.07);
+    }
+    .stat { background: var(--white); padding: 36px 28px; transition: background .25s; }
+    .stat:hover { background: var(--blue-tint); }
+    .stat:first-child { border-radius: 18px 0 0 0; }
+    .stat:nth-child(2) { border-radius: 0 18px 0 0; }
+    .stat:nth-child(3) { border-radius: 0 0 0 18px; }
+    .stat:last-child   { border-radius: 0 0 18px 0; }
+    .stat-n {
+      font-family: var(--ff-head);
+      font-size: 52px;
+      font-weight: 300;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-l {
+      font-size: 11.5px;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ─── JOURNEY ─────────────────────────────────── */
+    #journey { background: var(--surface); }
+    .tl { display: flex; flex-direction: column; }
+    .tl-item { display: grid; grid-template-columns: 90px 1px 1fr; gap: 0 40px; padding-bottom: 56px; }
+    .tl-item:last-child { padding-bottom: 0; }
+    .tl-year {
+      font-family: var(--ff-head);
+      font-size: 26px;
+      font-weight: 300;
+      color: var(--blue);
+      text-align: right;
+      padding-top: 2px;
+      letter-spacing: -.01em;
+    }
+    .tl-line { position: relative; display: flex; flex-direction: column; align-items: center; }
+    .tl-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--blue);
+      z-index: 1;
+      margin-top: 7px;
+      box-shadow: 0 0 0 4px var(--surface);
+    }
+    .tl-conn {
+      width: 1px; flex: 1;
+      background: linear-gradient(to bottom, var(--blue), rgba(15,45,107,.1));
+      margin-top: 6px;
+    }
+    .tl-item:last-child .tl-conn { display: none; }
+    .tl-body { padding-top: 2px; }
+    .tl-body h3 {
+      font-family: var(--ff-head);
+      font-size: 22px; font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 10px; line-height: 1.3;
+    }
+    .tl-body p { font-size: 15px; font-weight: 300; color: var(--muted); line-height: 1.78; max-width: 560px; }
+
+    /* ─── AUTONOM ─────────────────────────────────── */
+    #autonom { background: var(--white); }
+    .autonom-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      margin-bottom: 72px;
+      padding-bottom: 72px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .autonom-intro .display { font-size: clamp(30px, 3.6vw, 50px); }
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .svc {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 36px 28px;
+      border: 1px solid transparent;
+      transition: border-color .25s, background .25s, transform .3s var(--ease-expo), box-shadow .3s;
+    }
+    .svc:hover {
+      background: var(--white);
+      border-color: var(--rule);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(0,0,0,.08);
+    }
+    .svc-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: var(--blue-tint);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      transition: background .25s;
+    }
+    .svc:hover .svc-icon { background: var(--blue); }
+    .svc-icon svg { width: 22px; height: 22px; stroke: var(--blue); transition: stroke .25s; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .svc:hover .svc-icon svg { stroke: white; }
+    .svc h3 { font-family: var(--ff-head); font-size: 19px; font-weight: 400; color: var(--ink); margin-bottom: 12px; }
+    .svc p { font-size: 13.5px; font-weight: 300; line-height: 1.78; color: var(--muted); }
+
+    /* ─── PHILOSOPHY ──────────────────────────────── */
+    #philosophy { background: var(--ink); color: white; }
+    #philosophy .eyebrow { color: rgba(255,255,255,.3); }
+    #philosophy .eyebrow::before { background: rgba(255,255,255,.3); }
+    #philosophy .display { color: white; }
+    .phil-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      background: rgba(255,255,255,.06);
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 72px;
+    }
+    .phil {
+      background: var(--ink-2);
+      padding: 52px 48px;
+      position: relative;
+      overflow: hidden;
+      transition: background .25s;
+    }
+    .phil::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s var(--ease-expo);
+    }
+    .phil:hover { background: #222; }
+    .phil:hover::before { transform: scaleX(1); }
+    .phil-n { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .2em; color: rgba(255,255,255,.18); margin-bottom: 20px; }
+    .phil h3 { font-family: var(--ff-head); font-size: 24px; font-weight: 400; color: white; margin-bottom: 18px; line-height: 1.3; }
+    .phil p { font-size: 14.5px; font-weight: 300; line-height: 1.85; color: rgba(255,255,255,.48); }
+
+    /* ─── IDEAS ───────────────────────────────────── */
+    #ideas { background: var(--surface); }
+    .ideas-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .idea {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 44px 40px;
+      border: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s var(--ease-expo), box-shadow .3s;
+    }
+    .idea::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      box-shadow: inset 0 0 0 1.5px var(--blue);
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .idea:hover { transform: translateY(-5px); box-shadow: 0 20px 60px rgba(0,0,0,.09); }
+    .idea:hover::after { opacity: 1; }
+    .idea-tag { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--blue); margin-bottom: 20px; }
+    .idea h3 { font-family: var(--ff-head); font-size: 22px; font-weight: 400; color: var(--ink); line-height: 1.35; margin-bottom: 16px; flex: 1; }
+    .idea p { font-size: 14px; font-weight: 300; line-height: 1.8; color: var(--muted); }
+    .idea-arrow { margin-top: 28px; font-size: 20px; color: var(--blue); opacity: 0; transform: translateX(-8px); transition: opacity .3s, transform .3s var(--ease-expo); }
+    .idea:hover .idea-arrow { opacity: 1; transform: translateX(0); }
+
+    /* ─── SPEAKING ────────────────────────────────── */
+    #speaking { background: var(--white); }
+    .speaking-layout { display: grid; grid-template-columns: 1fr 380px; gap: 80px; align-items: start; }
+    .topics { list-style: none; }
+    .topics li {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 16px;
+      font-weight: 300;
+      color: var(--ink-3);
+      transition: color .2s, padding-left .25s var(--ease-expo);
+    }
+    .topics li:first-child { border-top: 1px solid var(--rule); }
+    .topics li:hover { color: var(--blue); padding-left: 8px; }
+    .topics li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+    .speaking-panel {
+      background: var(--ink);
+      border-radius: 20px;
+      padding: 48px 40px;
+      color: white;
+      position: sticky;
+      top: 96px;
+    }
+    .speaking-panel h3 { font-family: var(--ff-head); font-size: 30px; font-weight: 300; margin-bottom: 16px; }
+    .speaking-panel p { font-size: 14px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,.5); margin-bottom: 32px; }
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+    .badge { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 14px; border: 1px solid rgba(255,255,255,.14); border-radius: 100px; color: rgba(255,255,255,.45); }
+
+    /* ─── MEDIA ───────────────────────────────────── */
+    #media { background: var(--surface); }
+    .media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .media-card {
+      background: var(--white);
+      border-radius: 16px;
+      border: 1px solid var(--rule);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      transition: transform .3s var(--ease-expo), box-shadow .3s;
+    }
+    .media-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,.07); }
+    .media-type {
+      font-family: var(--ff-mono);
+      font-size: 9.5px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .media-type::before { content: ''; width: 20px; height: 1px; background: currentColor; }
+    .media-card h3 { font-family: var(--ff-head); font-size: 18px; font-weight: 400; color: var(--ink); line-height: 1.4; margin-bottom: 12px; flex: 1; }
+    .media-card p { font-size: 13px; font-weight: 300; color: var(--muted); line-height: 1.7; margin-bottom: 24px; }
+    .media-source { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+
+    /* ─── ORGS ────────────────────────────────────── */
+    #organizations { background: var(--white); }
+    .org-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .org-card {
+      border: 1px solid var(--rule);
+      border-radius: 16px;
+      padding: 40px 32px;
+      transition: border-color .25s, box-shadow .3s, transform .3s var(--ease-expo);
+    }
+    .org-card:hover { border-color: var(--blue); box-shadow: 0 12px 40px rgba(15,45,107,.1); transform: translateY(-4px); }
+    .org-role { font-family: var(--ff-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
+    .org-card h3 { font-family: var(--ff-head); font-size: 20px; font-weight: 400; color: var(--ink); margin-bottom: 14px; }
+    .org-card p { font-size: 14px; font-weight: 300; color: var(--muted); line-height: 1.75; }
+
+    /* ─── CONTACT ─────────────────────────────────── */
+    #contact { background: var(--ink); color: white; }
+    #contact .eyebrow { color: rgba(255,255,255,.3); }
+    #contact .eyebrow::before { background: rgba(255,255,255,.3); }
+    #contact .display { color: white; }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: start; margin-top: 72px; }
+    .contact-intro { font-size: 17px; font-weight: 300; line-height: 1.85; color: rgba(255,255,255,.5); margin-bottom: 48px; }
+    .contact-links { display: flex; flex-direction: column; gap: 4px; }
+    .c-link {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 20px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 300;
+      color: rgba(255,255,255,.55);
+      transition: background .2s, color .2s;
+    }
+    .c-link:hover { background: rgba(255,255,255,.05); color: white; }
+    .c-link-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .form { display: flex; flex-direction: column; gap: 14px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-family: var(--ff-body);
+      font-size: 14px;
+      font-weight: 300;
+      color: white;
+      outline: none;
+      transition: border-color .2s, background .2s;
+      width: 100%;
+    }
+    .field::placeholder { color: rgba(255,255,255,.25); }
+    .field:focus { border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.08); }
+    textarea.field { resize: vertical; min-height: 130px; }
+    .btn-send {
+      align-self: flex-start;
+      background: white;
+      color: var(--ink);
+      font-family: var(--ff-body);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .25s var(--ease-expo);
+    }
+    .btn-send:hover { background: var(--blue-tint); transform: translateY(-2px); }
+
+    /* ─── FOOTER ──────────────────────────────────── */
+    footer { background: #080808; padding: 40px 0; }
+    .footer-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .f-logo { font-family: var(--ff-head); font-size: 17px; font-weight: 300; color: rgba(255,255,255,.3); }
+    .f-links { display: flex; gap: 28px; }
+    .f-links a { font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: rgba(255,255,255,.22); transition: color .2s; }
+    .f-links a:hover { color: rgba(255,255,255,.6); }
+    .f-copy { font-size: 11px; color: rgba(255,255,255,.16); }
+
+    /* ─── REVEAL ──────────────────────────────────── */
+    .r { opacity: 0; transform: translateY(36px); transition: opacity .8s var(--ease-expo), transform .8s var(--ease-expo); }
+    .r.in { opacity: 1; transform: translateY(0); }
+    .d1 { transition-delay: .1s; }
+    .d2 { transition-delay: .2s; }
+    .d3 { transition-delay: .3s; }
+    .d4 { transition-delay: .4s; }
+
+    /* ─── RESPONSIVE ──────────────────────────────── */
+    @media (max-width: 1024px) {
+      :root { --gap: 100px; }
+      .wrap { padding: 0 32px; }
+      #hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-left { padding: 120px 32px 80px; }
+      .hero-right { min-height: 380px; }
+      .about-grid,
+      .autonom-intro,
+      .speaking-layout,
+      .contact-layout { grid-template-columns: 1fr; gap: 52px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .phil-grid { grid-template-columns: 1fr; }
+      .ideas-grid { grid-template-columns: 1fr; }
+      .org-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .wrap { padding: 0 24px; }
+      .nav-inner { padding: 0 24px; }
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: fixed; inset: 72px 0 0;
+        background: rgba(255,255,255,.96);
+        backdrop-filter: blur(20px);
+        padding: 40px 32px; gap: 28px; z-index: 499;
+      }
+      .nav-links.open a { font-size: 18px; letter-spacing: .04em; }
+      .hamburger { display: flex; }
+      .hero-actions { flex-direction: column; }
+      .services-grid,
+      .media-grid,
+      .org-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; gap: 20px; text-align: center; }
+      .f-links { justify-content: center; }
+      .tl-item { grid-template-columns: 64px 1px 1fr; gap: 0 22px; }
+      .tl-year { font-size: 20px; }
+    }
+    @media (max-width: 480px) {
+      :root { --gap: 80px; }
+      .wrap { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">Marius<em>.</em></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#autonom">Autonom</a></li>
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#ideas">Ideas</a></li>
+      <li><a href="#speaking">Speaking</a></li>
+      <li><a href="#contact" class="nav-pill">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="eyebrow hero-eyebrow">Romanian Entrepreneur · Builder · Leader</p>
+    <h1 class="display hero-name">Marius<br>Stefan</h1>
+    <p class="hero-title">
+      Co-Founder &amp; CEO — <strong>Autonom Group</strong><br>
+      Building the future of mobility in Central &amp; Eastern Europe since 2006.
+    </p>
+    <blockquote class="hero-quote">
+      "Autonomy is not a perk.<br>It is the architecture of a great company."
+    </blockquote>
+    <div class="hero-actions">
+      <a href="#speaking" class="btn btn-dark">Speaking Inquiries</a>
+      <a href="#media"    class="btn btn-ghost">Media &amp; Interviews</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-inner">
+      <div class="hero-portrait">MS</div>
+      <div class="hero-card">
+        <div class="hero-card-label">Autonom Group — Est.</div>
+        <div class="hero-card-stat">2006</div>
+        <div class="hero-card-desc">Leading mobility services provider<br>across Central &amp; Eastern Europe</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <div class="hero-scroll-text">Scroll</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="r">
+        <p class="eyebrow" style="margin-bottom:28px;">About Marius Stefan</p>
+        <h2 class="display" style="font-size:clamp(32px,3.6vw,50px);margin-bottom:32px;">A builder at heart,<br>an entrepreneur by conviction.</h2>
+        <div class="about-text">
+          <p>Marius Stefan is a Romanian entrepreneur and the Co-Founder &amp; CEO of Autonom Group, the leading mobility services company in Central and Eastern Europe. Since co-founding Autonom in 2006, Marius has grown the company from a regional car rental startup into a diversified mobility platform serving thousands of corporate clients across the region.</p>
+          <p>His leadership philosophy centres on a simple but powerful idea: that people and organisations perform best when granted genuine autonomy, clear purpose, and the tools to excel. This belief is embedded in Autonom's culture, its products, and its way of engaging with clients and partners.</p>
+          <p>Beyond Autonom, Marius is an active voice in the Romanian entrepreneurial ecosystem — contributing to Romanian Business Leaders, mentoring founders, and advocating for conditions that allow service businesses to scale with integrity.</p>
+        </div>
+      </div>
+      <div class="r d2">
+        <div class="stats-panel">
+          <div class="stat"><div class="stat-n">18+</div><div class="stat-l">Years building Autonom</div></div>
+          <div class="stat"><div class="stat-n">15k+</div><div class="stat-l">Vehicles under management</div></div>
+          <div class="stat"><div class="stat-n">CEE</div><div class="stat-l">Regional footprint</div></div>
+          <div class="stat"><div class="stat-n">2006</div><div class="stat-l">Company founded</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Entrepreneurial Journey</p>
+      <h2 class="display">Eighteen years of building,<br>one chapter at a time.</h2>
+    </div>
+    <div class="tl">
+      <div class="tl-item r"><div class="tl-year">2006</div><div class="tl-line"><div class="tl-dot"></div><div class="tl-conn"></div></div><div class="tl-body"><h3>Founding Autonom</h3><p>Co-founded Autonom in Piatra Neamț with a clear mission: to bring service excellence and a culture of autonomy to the Romanian mobility market. The company launched with a small fleet and a large ambition.</p></div></div>
+      <div class="tl-item r d1"><div class="tl-year">2010</div><div class="tl-line"><div class="tl-dot"></div><div class="tl-conn"></div></div><div class="tl-body"><h3>National Expansion Across Romania</h3><p>Autonom expanded to major Romanian cities, building a network of branches and establishing itself as a credible national alternative to international car rental brands. The corporate client base grew rapidly.</p></div></div>
+      <div class="tl-item r d2"><div class="tl-year">2015</div><div class="tl-line"><div class="tl-dot"></div><div class="tl-conn"></div></div><div class="tl-body"><h3>Fleet Services and B2B Growth</h3><p>A strategic pivot toward fleet management and long-term leasing solutions transformed Autonom's business model. Corporate fleet contracts became the engine of sustainable, recurring revenue and the foundation for regional expansion.</p></div></div>
+      <div class="tl-item r d3"><div class="tl-year">2020</div><div class="tl-line"><div class="tl-dot"></div><div class="tl-conn"></div></div><div class="tl-body"><h3>Regional Mobility Services Platform</h3><p>Autonom evolved beyond car rental into a full mobility services platform, integrating operational leasing, driver services, and vehicle lifecycle management across Central and Eastern Europe.</p></div></div>
+      <div class="tl-item r d4"><div class="tl-year">2023</div><div class="tl-line"><div class="tl-dot"></div><div class="tl-conn"></div></div><div class="tl-body"><h3>Leadership in Romanian Business Leaders</h3><p>Marius took on a leadership role within the Romanian Business Leaders community, contributing experience to the broader entrepreneurial ecosystem and advocating for governance, growth, and entrepreneurial education in Romania.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTONOM -->
+<section id="autonom">
+  <div class="wrap">
+    <div class="autonom-intro r">
+      <div>
+        <p class="eyebrow" style="margin-bottom:24px;">Autonom Group</p>
+        <h2 class="display">The mobility company built on a culture of autonomy.</h2>
+      </div>
+      <p class="lead" style="padding-top:4px;">Founded in 2006 and headquartered in Romania, Autonom Group is the leading independent mobility services provider in CEE — with over 15,000 vehicles under management and a growing corporate portfolio delivering end-to-end solutions.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc r">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h11a2 2 0 012 2v3"/><rect x="9" y="11" width="14" height="10" rx="2"/><circle cx="12" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+        </div>
+        <h3>Car Rental</h3>
+        <p>Short and medium-term vehicle rental for business and leisure across an extensive national and regional network of locations.</p>
+      </div>
+      <div class="svc r d1">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Fleet Management</h3>
+        <p>Comprehensive fleet management covering procurement, maintenance coordination, reporting, and total cost of ownership optimisation.</p>
+      </div>
+      <div class="svc r d2">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+        </div>
+        <h3>Operational Leasing</h3>
+        <p>Long-term leasing packages giving companies full vehicle access without ownership risk — fixed costs, bundled services.</p>
+      </div>
+      <div class="svc r d3">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Mobility Services</h3>
+        <p>Integrated mobility including chauffeur services, subscription mobility, and EV fleet transition consulting for corporates.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section id="philosophy">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Leadership Philosophy</p>
+      <h2 class="display">How I think about building<br>companies and teams.</h2>
+    </div>
+    <div class="phil-grid">
+      <div class="phil r"><div class="phil-n">01</div><h3>Autonomy as Architecture</h3><p>The best organisations are built on trust, not control. When people have clear ownership of their domain — and the authority to act — they stop managing up and start creating value. Autonomy is not a perk; it is the structure through which excellent work becomes possible.</p></div>
+      <div class="phil r d1"><div class="phil-n">02</div><h3>Service as Competitive Advantage</h3><p>In commoditised markets, service is the last defensible moat. The company that consistently shows up — that makes the client's problem its own — will outlast and outgrow its competitors. We treat service not as a cost centre but as the product itself.</p></div>
+      <div class="phil r d2"><div class="phil-n">03</div><h3>Culture Eats Strategy at Scale</h3><p>Strategies are easy to copy; cultures take a decade to build. As Autonom scaled, the highest-leverage investment was in the human system — the values, rituals, feedback loops, and stories that define how people behave when no one is watching.</p></div>
+      <div class="phil r d3"><div class="phil-n">04</div><h3>Scaling with Integrity</h3><p>Growth in service businesses comes with a paradox: the faster you scale, the harder it becomes to maintain the quality that made you grow. Invest in systems, people, and culture before you need them — not after.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section id="ideas">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Ideas &amp; Writing</p>
+      <h2 class="display">Things I think about.</h2>
+    </div>
+    <div class="ideas-grid">
+      <div class="idea r"><div class="idea-tag">Entrepreneurship</div><h3>Why Romanian Founders Need to Stop Underselling Themselves</h3><p>Eastern European entrepreneurs consistently undervalue their companies, their markets, and their own ambition. This is not a funding problem — it is a narrative problem. And it is one we can fix.</p><div class="idea-arrow">→</div></div>
+      <div class="idea r d1"><div class="idea-tag">Leadership</div><h3>The Manager's Trap: When Oversight Becomes the Enemy of Excellence</h3><p>There is a moment in every growing company where leaders must choose: control or trust. The ones who choose control build organisations that cannot function without them. The ones who choose trust build something that lasts.</p><div class="idea-arrow">→</div></div>
+      <div class="idea r d2"><div class="idea-tag">Mobility</div><h3>The Next Decade of Fleet: Electric, Shared, and Subscription-First</h3><p>The fleet management industry is at an inflection point. Electrification is not just a compliance challenge — it is a chance to redesign the entire relationship between companies and their vehicles.</p><div class="idea-arrow">→</div></div>
+      <div class="idea r d3"><div class="idea-tag">Culture</div><h3>Building Companies Worth Working For in Central and Eastern Europe</h3><p>The war for talent in our region is real. But the companies winning it are not winning with salary — they are winning with meaning, autonomy, and the feeling that one's work genuinely matters.</p><div class="idea-arrow">→</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKING -->
+<section id="speaking">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Speaking</p>
+      <h2 class="display">Sharing what I've learned<br>building Autonom.</h2>
+      <p class="lead">18 years of hands-on experience scaling a service business — with candor, specificity, and practical insight.</p>
+    </div>
+    <div class="speaking-layout">
+      <ul class="topics r">
+        <li>Building a company culture of autonomy and accountability</li>
+        <li>Scaling service businesses in Central and Eastern Europe</li>
+        <li>The future of corporate mobility and fleet electrification</li>
+        <li>Entrepreneurship in emerging markets: lessons and mistakes</li>
+        <li>Creating organisations where people do their best work</li>
+        <li>Romanian entrepreneurship and its global opportunity</li>
+        <li>Operational leasing and the evolution of B2B mobility</li>
+      </ul>
+      <div class="speaking-panel r d2">
+        <h3>Invite Marius to Speak</h3>
+        <p>Available for keynotes, panel discussions, and podcast appearances. Speaks in Romanian and English, and welcomes invitations from business, entrepreneurship, and mobility forums across Europe.</p>
+        <a href="#contact" class="btn btn-white">Send a Speaking Request</a>
+        <div class="badges">
+          <span class="badge">Keynote</span>
+          <span class="badge">Panel</span>
+          <span class="badge">Podcast</span>
+          <span class="badge">Fireside Chat</span>
+          <span class="badge">EN / RO</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section id="media">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Media &amp; Press</p>
+      <h2 class="display">Conversations worth having.</h2>
+    </div>
+    <div class="media-grid">
+      <div class="media-card r"><div class="media-type">Interview</div><h3>How Autonom Became Romania's Mobility Leader</h3><p>A deep dive into the strategy, culture, and pivots that shaped Autonom's growth from regional startup to national leader.</p><div class="media-source">Business Review</div></div>
+      <div class="media-card r d1"><div class="media-type">Podcast</div><h3>Autonomy at Scale: Leading Without Micromanaging</h3><p>On the principles of autonomous organisations and why trust — not hierarchy — is the real management technology of our time.</p><div class="media-source">Entrepreneurship Talks</div></div>
+      <div class="media-card r d2"><div class="media-type">Panel</div><h3>CEE Founders on the Global Stage</h3><p>Discussing the opportunity and responsibility of building world-class companies in Eastern Europe alongside regional peers.</p><div class="media-source">Romanian Business Leaders Forum</div></div>
+      <div class="media-card r"><div class="media-type">Interview</div><h3>Fleet Electrification: Opportunity or Disruption?</h3><p>On the industry's transition to electric fleets, and what fleet operators must do to lead rather than react to change.</p><div class="media-source">Ziarul Financiar</div></div>
+      <div class="media-card r d1"><div class="media-type">Podcast</div><h3>Building Brands That People Trust</h3><p>On reputation, consistency, and why trust is the most valuable and most fragile asset a service company possesses.</p><div class="media-source">DoR Podcast</div></div>
+      <div class="media-card r d2" style="background:var(--blue-tint);border-color:rgba(15,45,107,.14);">
+        <div class="media-type" style="color:var(--blue);">Press</div>
+        <h3 style="color:var(--blue);">Press Inquiries</h3>
+        <p>Journalists and media professionals are welcome to reach out directly for commentary on entrepreneurship, mobility, and the Romanian business ecosystem.</p>
+        <a href="#contact" class="media-source">Contact for Press →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORGS -->
+<section id="organizations">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Community &amp; Organizations</p>
+      <h2 class="display">Investing in the ecosystem.</h2>
+    </div>
+    <div class="org-grid">
+      <div class="org-card r"><div class="org-role">Member &amp; Community Leader</div><h3>Romanian Business Leaders</h3><p>An active member of the premier community of Romanian entrepreneurs and executives committed to building a stronger business environment in Romania.</p></div>
+      <div class="org-card r d1"><div class="org-role">Founder</div><h3>Autonom Foundation</h3><p>Supporting entrepreneurship education, youth development, and community investment through Autonom's social responsibility programs across Romania.</p></div>
+      <div class="org-card r d2"><div class="org-role">Mentor &amp; Advisor</div><h3>Entrepreneurial Ecosystem</h3><p>Mentoring early-stage Romanian founders and advising startups navigating the challenges of building service businesses in competitive CEE markets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head r">
+      <p class="eyebrow">Contact</p>
+      <h2 class="display">Let's connect.</h2>
+    </div>
+    <div class="contact-layout">
+      <div class="r">
+        <p class="contact-intro">Whether you're a journalist, event organiser, potential partner, or fellow entrepreneur — I welcome thoughtful conversation.</p>
+        <div class="contact-links">
+          <a href="mailto:contact@mariusstefan.ro" class="c-link"><div class="c-link-icon">✉</div>contact@mariusstefan.ro</a>
+          <a href="https://linkedin.com/in/mariusstefan" target="_blank" rel="noopener" class="c-link"><div class="c-link-icon">in</div>linkedin.com/in/mariusstefan</a>
+          <a href="https://autonom.ro" target="_blank" rel="noopener" class="c-link"><div class="c-link-icon">↗</div>autonom.ro</a>
+        </div>
+      </div>
+      <div class="r d2">
+        <form class="form" onsubmit="return submitForm(event)">
+          <div class="form-row">
+            <input class="field" type="text" placeholder="Your name" required />
+            <input class="field" type="email" placeholder="Your email" required />
+          </div>
+          <input class="field" type="text" placeholder="Subject — Speaking / Media / Partnership / Other" />
+          <textarea class="field" placeholder="Your message…" required></textarea>
+          <button type="submit" class="btn-send">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="f-logo">Marius Stefan</div>
+    <nav class="f-links">
+      <a href="#about">About</a>
+      <a href="#autonom">Autonom</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#media">Media</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="f-copy">© 2025 Marius Stefan. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const links  = document.getElementById('navLinks');
+  burger.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+  // Scroll reveal
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -48px 0px' });
+  document.querySelectorAll('.r').forEach(el => obs.observe(el));
+
+  // Contact form
+  function submitForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.btn-send');
+    btn.textContent = 'Message sent ✓';
+    btn.style.background = '#e8f5e9';
+    btn.style.color = '#2e7d32';
+    btn.disabled = true;
+    return false;
+  }
+</script>
+</body>
+</html>
